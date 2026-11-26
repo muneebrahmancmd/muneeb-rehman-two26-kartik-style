@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "xp-desktop",
+  "title": "Muneeb Rehman XP Desktop",
+  "category": "Windows XP desktop portfolio",
+  "image": "/projects/01-xp-desktop.jpg",
+  "url": "https://muneeb-rehman-xp-desktop.vercel.app/"
+ },
+ {
+  "slug": "pear-style",
+  "title": "Muneeb Rehman Pear Style",
+  "category": "Scroll-driven WebGL portfolio",
+  "image": "/projects/02-pear-style.jpg",
+  "url": "https://muneeb-rehman-pear-style.vercel.app/"
+ },
+ {
+  "slug": "muna-haqi-portfolio",
+  "title": "Muna Haqi Portfolio",
+  "category": "Creative portfolio",
+  "image": "/projects/03-muna-haqi-portfolio.jpg",
+  "url": "https://muna-haqi-portfolio.vercel.app/"
+ },
+ {
+  "slug": "portfolio-20",
+  "title": "Muneeb Rehman Portfolio 20",
+  "category": "Animated portfolio",
+  "image": "/projects/04-portfolio-20.jpg",
+  "url": "https://muneeb-rehman-portfolio-20.vercel.app/"
+ },
+ {
+  "slug": "muna-portfolio-2k26-vercel",
+  "title": "Muna Portfolio 2K26",
+  "category": "Portfolio \u00b7 Vercel",
+  "image": "/projects/05-muna-portfolio-2k26-vercel.jpg",
+  "url": "https://muna-portfolio-2k26.vercel.app/"
+ },
+ {
+  "slug": "sebg-style",
+  "title": "Sebg Style",
+  "category": "Animated portfolio with a 3D mascot",
+  "image": "/projects/06-sebg-style.jpg",
+  "url": "https://muneeb-rehman-sebg-style.vercel.app/"
+ },
+ {
+  "slug": "muneeb-awwwards-portfolio",
+  "title": "Muneeb Awwwards Portfolio",
+  "category": "Awwwards-style portfolio",
+  "image": "/projects/07-muneeb-awwwards-portfolio.jpg",
+  "url": "https://muneeb-awwwards-portfolio.netlify.app/"
+ },
+ {
+  "slug": "muna-226",
+  "title": "Muna 226",
+  "category": "Studio-style portfolio",
+  "image": "/projects/08-muna-226.jpg",
+  "url": "https://muna-226.netlify.app/"
+ },
+ {
+  "slug": "muneeb-port-folio",
+  "title": "Muneeb Port Folio",
+  "category": "Personal portfolio",
+  "image": "/projects/09-muneeb-port-folio.jpg",
+  "url": "https://muneeb-port-folio.netlify.app/"
+ },
+ {
+  "slug": "muna-portfolio-2k26-netlify",
+  "title": "Muna Portfolio 2K26",
+  "category": "Portfolio \u00b7 Netlify",
+  "image": "/projects/10-muna-portfolio-2k26-netlify.jpg",
+  "url": "https://muna-portfolio-2k26.netlify.app/"
+ },
+ {
+  "slug": "muneeb-portfolio-1",
+  "title": "Muneeb Portfolio 1",
+  "category": "Personal portfolio",
+  "image": "/projects/11-muneeb-portfolio-1.jpg",
+  "url": "https://muneeb-portfolio-1.netlify.app/"
+ },
+ {
+  "slug": "crency-style",
+  "title": "Muneeb Rehman Crency Style",
+  "category": "Agency-style website",
+  "image": "/projects/12-crency-style.jpg",
+  "url": "https://muneeb-rehman-crency-style.vercel.app/"
+ },
+ {
+  "slug": "portfolio-lusion",
+  "title": "Muneeb Rehman Portfolio Lusion",
+  "category": "3D WebGL portfolio",
+  "image": "/projects/13-portfolio-lusion.jpg",
+  "url": "https://muneeb-rehman-portfolio-lusion.vercel.app/"
+ },
+ {
+  "slug": "portfolio-darw",
+  "title": "Muneeb Rehman Portfolio Darw",
+  "category": "Minimal developer portfolio",
+  "image": "/projects/14-portfolio-darw.jpg",
+  "url": "https://muneeb-rehman-portfolio-darw.vercel.app/"
+ },
+ {
+  "slug": "muneeb-rehman-40",
+  "title": "Muneeb Rehman 40",
+  "category": "Personal portfolio",
+  "image": "/projects/15-muneeb-rehman-40.jpg",
+  "url": "https://muneeb-rehman-40.vercel.app/"
+ },
+ {
+  "slug": "muneeb-portfolio-50",
+  "title": "Muneeb Portfolio 50",
+  "category": "Personal portfolio",
+  "image": "/projects/16-muneeb-portfolio-50.jpg",
+  "url": "https://muneeb-portfolio-50.netlify.app/"
+ },
+ {
+  "slug": "dev-portfolio",
+  "title": "Dev Portfolio",
+  "category": "Developer portfolio",
+  "image": "/projects/17-dev-portfolio.jpg",
+  "url": "https://muneeb-dev-portfolio.netlify.app/"
+ },
+ {
+  "slug": "muneeb-dev",
+  "title": "Muneeb Dev",
+  "category": "Developer portfolio",
+  "image": "/projects/18-muneeb-dev.jpg",
+  "url": "https://muneeb-dev.netlify.app/"
+ }
+]

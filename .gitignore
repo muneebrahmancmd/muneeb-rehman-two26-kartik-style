@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tar.gz
+.impeccable/review/
+reference/
+.sites-local/
+
+.env
+.env.*
+!.env.example
